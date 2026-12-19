@@ -1,6 +1,6 @@
 ---
 name: sigmaos-obsidian-maintenance
-description: Maintain SigmaOS-obsidian (system): SigmaOS integration for Obsidian notes: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-obsidian (system): SigmaOS integration for Obsidian notes: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-obsidian Maintenance & Parity Skill
